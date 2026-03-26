@@ -42,7 +42,7 @@ This shim avoids all of these: no pipe management (inherits handles with `bInher
 
 ```bash
 # Clone
-git clone https://github.com/araguard/wsl-git-shim.git
+git clone https://github.com/aleixrodriala/wsl-git-shim.git
 cd wsl-git-shim
 
 # Build

@@ -19,7 +19,7 @@
  * transparently. This is why wsl-git-bridge (which creates its own pipes)
  * doesn't work with Desktop — double-piping causes deadlocks.
  *
- * https://github.com/araguard/wsl-git-shim
+ * https://github.com/aleixrodriala/wsl-git-shim
  */
 
 #include <windows.h>
